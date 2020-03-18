@@ -9,7 +9,7 @@ kelebihan Node Js :
 4.Perangkat lunak ini merupakan bersifat open source
 5.Meminimalisir kesalahan antara pemrograman di sisi server dan sisi client karena menggunakan bahasa pemrograman yang sama yaitu Javascript.
 
--ekosistem perangkat yang saya gunakan windows 10 versi 1809
+-ekosistem perangkat yang saya gunakan windows 10 versi 1809 64bit
 
 -langkah langkah instalasi node js pada windows 10 :
 1.download NodeJS di alamat berikut https://nodejs.org/en/download/
