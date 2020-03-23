@@ -27,5 +27,6 @@ git commit –m “tekweblanjut1800016017”
 hingga selesai seperti gambar berikut:
 ![11](https://user-images.githubusercontent.com/62318591/77319432-68fe0080-6d41-11ea-9ebd-3d468b1f46f2.png)
 ![12](https://user-images.githubusercontent.com/62318591/77319439-6b605a80-6d41-11ea-825c-6001e377391a.PNG)
+![13](https://user-images.githubusercontent.com/62318591/77321015-225dd580-6d44-11ea-9694-50090099a998.PNG)
 
 
